@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dwn7m8sh2doda"]
+
+[ext_resource type="Script" uid="uid://c02pplqtlrwc1" path="res://main.gd" id="1_ig7tw"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7dm0k"]
+lightmap_size_hint = Vector2i(14, 21)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_ig7tw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(100, 0, 0, 0, 0.2, 0, 0, 0, 100, 0, 0, 0)
+mesh = SubResource("BoxMesh_7dm0k")
